@@ -68,13 +68,7 @@ Then use:
 ### Clone the repository
 
 ```bash
-git clone https://github.com/your-username/email-password-validator.git
-```
-
-### Navigate to the project folder
-
-```bash
-cd email-password-validator
+https://github.com/yashbsl/Email-Password-Validator.git
 ```
 
 ### Run the project
