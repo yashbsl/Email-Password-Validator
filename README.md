@@ -8,7 +8,7 @@ A simple and responsive **Email & Password Validator** built using **HTML, CSS, 
 
 Example:
 
-`https://your-project-name.vercel.app`
+`https://email-password-validator-alpha.vercel.app/`
 
 ---
 
